@@ -393,6 +393,7 @@ img { max-width: 100%; height: auto; }
     .header-container { flex-direction: column; align-items: flex-start; }
     .position { flex-direction: column; gap: 6px; }
     .position-dates { order: -1; }
+    .position-main { flex-basis: auto; }
     .about-headshot { flex-basis: 150px; width: 150px; height: 150px; }
 }
 
