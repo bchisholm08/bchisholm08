@@ -58,7 +58,7 @@ h1, h2, h3, h4 {
     margin: 0 0 .5em;
 }
 
-h2 { font-size: 1.5rem; letter-spacing: -0.005em; }
+h2 { font-size: 1.35rem; letter-spacing: -0.005em; }
 h3 { font-size: 1.12rem; }
 
 p { margin: 0 0 1em; max-width: var(--measure); }
@@ -161,14 +161,14 @@ img { max-width: 100%; height: auto; }
 .masthead { padding: 68px 0 44px; border-bottom: 1px solid var(--rule); }
 
 .masthead h2 {
-    font-size: clamp(2rem, 5vw, 2.9rem);
+    font-size: clamp(1.4rem, 3vw, 1.7rem); /* edit the size of frontpage message Syntax: <absolute-size> | <relative-size> | <length-percentage [0,∞]> | math */
     letter-spacing: -0.02em;
     margin-bottom: 14px;
-    max-width: 24ch;
+    max-width: 36ch;
 }
 
 .masthead .role {
-    font-size: 1.04rem;
+    font-size: 1rem;
     color: var(--ink);
     margin-bottom: 18px;
     max-width: var(--measure);
@@ -350,7 +350,7 @@ img { max-width: 100%; height: auto; }
 .kitty-photos { display: flex; flex-wrap: wrap; gap: 22px; }
 .kitty-card { flex: 0 1 260px; }
 .kitty-card img { width: 100%; height: auto; border-radius: 4px; display: block; }
-.kitty-name { margin: 8px 0 0; font-size: .92rem; color: var(--muted); }
+.kitty-name { margin: 8px 0 0; font-size: 1.15rem; color: var(--muted); }
 
 .gallery--full { display: block; columns: 3 260px; column-gap: 22px; }
 .gallery--full .gallery-item { break-inside: avoid; margin-bottom: 22px; }
