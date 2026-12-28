@@ -2,7 +2,7 @@
 
 Post-Baccalaureate Researcher at the University of Minnesota. I study how people hear in noisy
 environments, with normal hearing, hearing loss, or a cochlear or auditory nerve implant.
-Applying to PhD programs in hearing science and auditory neuroscience for Fall 2027.
+I've applied to PhD programs in speech language and hearing science for fall 2027.
 
 **Currently**
 - Psychophysical testing for an auditory nerve implant, Sensory Optimization & Neural Implant Coding Lab
@@ -12,6 +12,6 @@ Applying to PhD programs in hearing science and auditory neuroscience for Fall 2
 
 **Tools:** MATLAB · R (mgcv, lme4, tidyverse) · EEG (BioSemi, EEGLAB) · pupillometry (Tobii Pro) · Python
 
-**Find me:** [brady-c.cc](https://brady-c.cc) · [CV](https://brady-c.cc/cv.pdf) · [ORCID](https://orcid.org/0009-0008-7627-6376) · chish071@umn.edu
+**Find me:** [brady-c.cc](https://brady-c.cc) · [CV](https://brady-c.cc/Chisholm_CV.pdf) · [ORCID](https://orcid.org/0009-0008-7627-6376) · chish071@umn.edu
 
 Outside the lab: running, reading, jazz, LEGO, and two cats who review my code.
