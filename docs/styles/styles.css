@@ -1,6 +1,6 @@
 /* =========================================================
    Brady M. Chisholm — site styles
-   Greyscale palette. Source Serif 4 headings, Roboto body.
+   Greyscale palette, light and dark. Source Serif 4 headings, Roboto body.
    Single stylesheet; no overrides appended below.
 ========================================================= */
 
@@ -27,9 +27,42 @@
     --rule:  #d8dbde;   /* hairlines, borders */
     --band:  #f2f3f4;   /* alternating section background */
     --page:  #ffffff;
+    --ink-hover: #2b323b; /* solid button hover */
+
+    --icon-invert: 0;   /* 1 in dark mode: flips the black icons and logo */
+    --switch-shift: 0;  /* 1 in dark mode: slides the switch knob */
 
     --measure: 68ch;    /* max line length for prose */
     --gutter: clamp(24px, 5vw, 40px);
+
+    color-scheme: light dark;   /* follow the device unless overridden below */
+}
+
+/* Same colors as light-dark(light, dark) pairs. Edit light values here too;
+   the plain ones above are only used by browsers without light-dark(). */
+@supports (color: light-dark(white, black)) {
+    :root {
+        --ink:   light-dark(#111418, #eceff2);
+        --body:  light-dark(#4a5560, #b4bcc5);
+        --muted: light-dark(#5d6872, #98a2ad);
+        --rule:  light-dark(#d8dbde, #343b43);
+        --band:  light-dark(#f2f3f4, #1d2126);
+        --page:  light-dark(#ffffff, #15181c);
+        --ink-hover: light-dark(#2b323b, #cbd1d7);
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root { --icon-invert: 1; --switch-shift: 1; }
+    }
+
+    /* Set by the header switch (scripts/theme.js) */
+    :root[data-theme="light"] { color-scheme: light; --icon-invert: 0; --switch-shift: 0; }
+    :root[data-theme="dark"]  { color-scheme: dark;  --icon-invert: 1; --switch-shift: 1; }
+
+    /* Always print dark text on white paper */
+    @media print {
+        :root, :root[data-theme] { color-scheme: light; --icon-invert: 0; }
+    }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -121,7 +154,7 @@ img { max-width: 100%; height: auto; }
 }
 
 .branding-link { text-decoration: none; color: inherit; display: flex; align-items: center; gap: 14px; }
-.site-logo { width: 52px; height: 52px; flex: 0 0 52px; display: block; }
+.site-logo { width: 52px; height: 52px; flex: 0 0 52px; display: block; filter: invert(var(--icon-invert)); }
 
 /* h1 on the home page, p elsewhere; both styled as the h1 */
 .site-branding .site-name {
@@ -142,6 +175,7 @@ img { max-width: 100%; height: auto; }
     max-width: none;
 }
 
+.header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; }
 .main-navigation { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 
 .main-navigation a {
@@ -154,6 +188,41 @@ img { max-width: 100%; height: auto; }
 
 .main-navigation a:hover { color: var(--ink); border-bottom-color: var(--rule); }
 .main-navigation a.active { color: var(--ink); font-weight: 700; border-bottom-color: var(--ink); }
+
+/* Dark mode switch */
+.theme-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+    padding: 8px 0;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    cursor: pointer;
+}
+.theme-switch:hover { color: var(--ink); }
+.theme-switch-icon { display: block; }
+.theme-switch-track {
+    display: block;
+    width: 38px;
+    height: 20px;
+    padding: 3px;
+    border: 1px solid currentColor;
+    border-radius: 10px;
+}
+/* Knob is drawn with a border so it stays visible in high-contrast modes */
+.theme-switch-track::before {
+    content: "";
+    display: block;
+    width: 12px;
+    height: 12px;
+    border: 6px solid currentColor;
+    border-radius: 50%;
+    transform: translateX(calc(var(--switch-shift) * 18px));
+    transition: transform .15s;
+}
+@media (scripting: none) { .theme-switch { display: none; } }
 
 /* =========================================================
    Masthead (homepage) and page banners
@@ -296,7 +365,7 @@ img { max-width: 100%; height: auto; }
     border: 1px solid var(--ink);
     border-radius: 3px;
 }
-.btn:hover { background-color: #2b323b; border-color: #2b323b; }
+.btn:hover { background-color: var(--ink-hover); border-color: var(--ink-hover); }
 
 .btn-secondary { background-color: transparent; color: var(--ink); }
 .btn-secondary:hover { background-color: var(--band); border-color: var(--ink); }
@@ -329,7 +398,7 @@ img { max-width: 100%; height: auto; }
     font-size: .95rem;
 }
 .document-link-card:hover { border-color: var(--ink); background-color: var(--band); }
-.document-icon { width: 20px; height: 20px; flex: 0 0 20px; opacity: .7; }
+.document-icon { width: 20px; height: 20px; flex: 0 0 20px; opacity: .7; filter: invert(var(--icon-invert)); }
 
 /* =========================================================
    Galleries

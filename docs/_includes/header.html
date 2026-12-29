@@ -7,12 +7,18 @@
                 <p class="subtitle">Post-Baccalaureate Researcher &middot; University of Minnesota</p></div>
             </a>
         </div>
-        <nav class="main-navigation" aria-label="Primary">
-            <a href="about.html"{% if page.nav == "about" %} class="active" aria-current="page"{% endif %}>About</a>
-            <a href="research.html"{% if page.nav == "research" %} class="active" aria-current="page"{% endif %}>Research</a>
-            <a href="photos.html"{% if page.nav == "photos" %} class="active" aria-current="page"{% endif %}>Photos</a>
-            <a href="Chisholm_CV.pdf">CV</a>
-            <a href="contact.html"{% if page.nav == "contact" %} class="active" aria-current="page"{% endif %}>Contact</a>
-        </nav>
+        <div class="header-actions">
+            <nav class="main-navigation" aria-label="Primary">
+                <a href="about.html"{% if page.nav == "about" %} class="active" aria-current="page"{% endif %}>About</a>
+                <a href="research.html"{% if page.nav == "research" %} class="active" aria-current="page"{% endif %}>Research</a>
+                <a href="photos.html"{% if page.nav == "photos" %} class="active" aria-current="page"{% endif %}>Photos</a>
+                <a href="Chisholm_CV.pdf">CV</a>
+                <a href="contact.html"{% if page.nav == "contact" %} class="active" aria-current="page"{% endif %}>Contact</a>
+            </nav>
+            <button type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Dark mode" title="Dark mode">
+                <svg class="theme-switch-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a.6.6 0 0 0-.8-.7 9.8 9.8 0 1 0 12.6 12.6.6.6 0 0 0-.7-.8z"/></svg>
+                <span class="theme-switch-track"></span>
+            </button>
+        </div>
     </div>
 </header>
