@@ -12,6 +12,6 @@ I've applied to PhD programs in speech language and hearing science for fall 202
 
 **Tools:** MATLAB · R (mgcv, lme4, tidyverse) · EEG (BioSemi, EEGLAB) · pupillometry (Tobii Pro) · Python
 
-**Find me:** [brady-c.cc](https://brady-c.cc) · [CV](https://brady-c.cc/Chisholm_CV.pdf) · [ORCID](https://orcid.org/0009-0008-7627-6376) · chish071@umn.edu
+**Find me:** [brady-c.com](https://brady-c.com) · [CV](https://brady-c.com/Chisholm_CV.pdf) · [ORCID](https://orcid.org/0009-0008-7627-6376) · chish071@umn.edu
 
 Outside the lab: running, reading, jazz, LEGO, and two cats who review my code.
